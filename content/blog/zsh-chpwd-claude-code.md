@@ -1,7 +1,7 @@
 ---
 title: "Claude Code の Bash tool と zsh の chpwd フックが衝突していた話"
-date: 2026-10-01
-draft: true
+date: 2026-12-23
+draft: false
 ---
 
 Claude Code に `cd` を含むコマンドを実行させていたら、関係のないはずのディレクトリ一覧が結果に混ざるようになった。原因は、人間用に書いていた zsh の設定だった。
